@@ -1,0 +1,214 @@
+{
+  "titulo": "Bem-vindo ao Open de Verão",
+  "subtitulo": "Dois fins de semana de tênis em Guaratiba.",
+  "oque": [
+    {
+      "titulo": "Lanchonete",
+      "texto": "Espetinhos, porções, refeições, bebidas e cervejas.",
+      "icone": "talheres",
+      "canto": "em parceria com Sabor de Guaratiba"
+    },
+    {
+      "titulo": "Lampião Burger",
+      "texto": "Hambúrguer artesanal na brasa.",
+      "logo": "logos/lampiao-branco.png"
+    },
+    {
+      "titulo": "Armazém do Shopping",
+      "texto": "Esfirras, kebabs e mais.",
+      "logo": "logos/armazem-branco.png"
+    },
+    {
+      "titulo": "Paan Açaí",
+      "texto": "Açaí e cremes.",
+      "logo": "logos/paan-branco.png"
+    },
+    {
+      "titulo": "Lobo Maki",
+      "texto": "A comida japonesa do tenista.",
+      "logo": "logos/lobomaki.png",
+      "fundo": "branco"
+    }
+  ],
+  "patrocinadores": [
+    {
+      "nome": "Grupo Guaratiba",
+      "cota": "platinum",
+      "logo": "logos/grupo.png",
+      "logoEscuro": "logos/grupo-branco.png"
+    },
+    {
+      "nome": "Honda Consórcio",
+      "cota": "platinum",
+      "logo": "logos/honda-consorcio.png",
+      "logoEscuro": "logos/honda-consorcio-branco.png"
+    },
+    {
+      "nome": "Honda Estilo",
+      "cota": "platinum",
+      "logo": "logos/honda-estilo.png",
+      "logoEscuro": "logos/honda-estilo-branco.png"
+    },
+    {
+      "nome": "Dr. Jan Kleber",
+      "cota": "ouro",
+      "logo": "logos/jan-kleber.png",
+      "logoEscuro": "logos/jan-kleber-branco.png"
+    },
+    {
+      "nome": "Princesa Material de Construção",
+      "cota": "ouro",
+      "logo": "logos/princesa.png",
+      "logoEscuro": "logos/princesa-branco.png"
+    },
+    {
+      "nome": "Sicoob",
+      "cota": "ouro",
+      "logo": "logos/sicoob-coop.png",
+      "logoEscuro": "logos/sicoob-coop-branco.png"
+    },
+    {
+      "nome": "Britaki Concreto",
+      "cota": "ouro",
+      "logo": "logos/britaki.png",
+      "logoEscuro": "logos/britaki-branco.png"
+    },
+    {
+      "nome": "Instituto Novaes",
+      "cota": "ouro",
+      "logo": "logos/novaes.png",
+      "logoEscuro": "logos/novaes-branco.png"
+    },
+    {
+      "nome": "Match Tie",
+      "cota": "prata",
+      "logo": "logos/match-tie.png"
+    },
+    {
+      "nome": "MeBok - Out of the Box",
+      "cota": "prata",
+      "logo": "logos/mebok.png",
+      "logoEscuro": "logos/mebok-branco.png"
+    },
+    {
+      "nome": "Mercearia Guaratiba",
+      "cota": "prata",
+      "logo": "logos/mercearia.png",
+      "logoEscuro": "logos/mercearia-branco.png"
+    },
+    {
+      "nome": "Paan Açaí",
+      "cota": "prata",
+      "logo": "logos/paan.png",
+      "logoEscuro": "logos/paan-branco.png"
+    },
+    {
+      "nome": "Pousada Rarogui's",
+      "cota": "prata",
+      "logo": "logos/raroguis.png",
+      "logoEscuro": "logos/raroguis-branco.png"
+    },
+    {
+      "nome": "Sabor de Guaratiba",
+      "cota": "prata",
+      "logo": "logos/sabor.png",
+      "logoEscuro": "logos/sabor-branco.png"
+    },
+    {
+      "nome": "Unigraf",
+      "cota": "prata",
+      "logo": "logos/unigraf.png",
+      "logoEscuro": "logos/unigraf-branco.png"
+    },
+    {
+      "nome": "Vila do Tenista",
+      "cota": "prata",
+      "logo": "logos/vila-tenista.png",
+      "logoEscuro": "logos/vila-tenista-branco.png"
+    },
+    {
+      "nome": "Armazém do Shopping",
+      "cota": "prata",
+      "logo": "logos/armazem.png",
+      "logoEscuro": "logos/armazem-branco.png"
+    },
+    {
+      "nome": "Farmácia Harmonize",
+      "cota": "prata",
+      "logo": "logos/harmonize.png",
+      "logoEscuro": "logos/harmonize-branco.png"
+    },
+    {
+      "nome": "La Taverna",
+      "cota": "prata",
+      "logo": "logos/taverna.png",
+      "logoEscuro": "logos/taverna-branco.png"
+    },
+    {
+      "nome": "La Vera Pizzeria",
+      "cota": "prata",
+      "logo": "logos/la-vera.png",
+      "logoEscuro": "logos/la-vera-branco.png"
+    },
+    {
+      "nome": "Mantto Sports",
+      "cota": "prata",
+      "logo": "logos/mantto.png",
+      "logoEscuro": "logos/mantto-branco.png"
+    },
+    {
+      "nome": "Mata da Praia Condomínio",
+      "cota": "prata",
+      "logo": "logos/mata-praia.png",
+      "logoEscuro": "logos/mata-praia-branco.png"
+    },
+    {
+      "nome": "Lampião Burger",
+      "cota": "prata",
+      "logo": "logos/lampiao.png",
+      "logoEscuro": "logos/lampiao-branco.png"
+    }
+  ],
+  "oferecimento": {
+    "inscritos": [
+      "Honda Consórcio",
+      "Honda Estilo"
+    ],
+    "chaves": [
+      "Grupo Guaratiba"
+    ],
+    "jogos": [
+      "Britaki Concreto"
+    ]
+  },
+  "info": {
+    "local": {
+      "titulo": "Local",
+      "texto": "Guaratiba Tênis Clube",
+      "sub": "Praia de Guaratiba, Prado – BA",
+      "botao": "Abrir no mapa",
+      "link": "https://maps.google.com/maps?cid=15033006702627760419"
+    },
+    "datas": {
+      "titulo": "Datas",
+      "linhas": [
+        [
+          "15 a 17/01",
+          "Duplas e 6ª Classe",
+          "Início: sexta-feira, 18h"
+        ],
+        [
+          "21 a 24/01",
+          "Simples, Feminino e Dupla 1ª",
+          "Início: quinta-feira, 14h30"
+        ]
+      ]
+    },
+    "regulamento": {
+      "titulo": "Regulamento",
+      "botao": "Ver regulamento",
+      "link": "#regulamento",
+      "sub": "Regras de disputa, horários e W.O."
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+ "texto": "O Open de Verão faz parte do Circuito Sicoob de Tênis 2027.",
+ "etapas": [
+  {
+   "nome": "Guaratiba Open de Verão",
+   "datas": "15 a 24 de janeiro",
+   "atual": true
+  },
+  {
+   "nome": "13º Planeta Open",
+   "datas": "25 de fevereiro a 7 de março"
+  },
+  {
+   "nome": "Open Eunatênis",
+   "datas": "13 a 16 de maio"
+  },
+  {
+   "nome": "Guaratiba Open de Inverno",
+   "datas": "16 a 25 de julho"
+  },
+  {
+   "nome": "Primavera Open Planeta Tênis",
+   "datas": "7 a 12 de setembro"
+  },
+  {
+   "nome": "Finals Tênis da Mata",
+   "datas": "11 a 14 de novembro"
+  }
+ ],
+ "ranking": "",
+ "pontosTexto": "Os pontos seguem o formato da ATP: em cada etapa, o atleta soma os pontos da fase que alcançou.",
+ "pontos": [
+  [
+   "Campeão",
+   1000
+  ],
+  [
+   "Vice-campeão",
+   750
+  ],
+  [
+   "Semifinal",
+   500
+  ],
+  [
+   "Quartas de final",
+   300
+  ],
+  [
+   "Oitavas de final",
+   150
+  ],
+  [
+   "16 avos de final",
+   100
+  ],
+  [
+   "32 avos de final",
+   50
+  ]
+ ],
+ "categorias": [
+  "2ª Classe",
+  "3ª Classe",
+  "4ª Classe",
+  "5ª Classe",
+  "Feminino B",
+  "Dupla - 3ª Classe",
+  "Dupla - 4ª Classe",
+  "Dupla - 5ª Classe"
+ ],
+ "vantagens": {
+  "titulo": "Jogue com vantagens. Seja Sicoob!",
+  "lead": "Ser cooperado Sicoob também tem vantagens dentro das quadras!",
+  "paragrafos": [
+   "Os cooperados Sicoob contam com 10% de desconto nas inscrições dos torneios do Circuito GP Sicoob de Tênis*.",
+   "Aproveite esse benefício, prepare sua raquete e já garanta seu desconto nos próximos torneios!"
+  ],
+  "subtitulo": "Ainda não é cooperado?",
+  "paragrafos2": [
+   "Venha fazer parte do Sicoob e descubra as vantagens de contar com uma instituição financeira cooperativa que acredita no esporte, nas pessoas e no desenvolvimento da nossa comunidade.",
+   "Entre em contato com uma de nossas agências e saiba como se tornar cooperado."
+  ],
+  "contatos": [
+   {
+    "cidade": "Teixeira de Freitas",
+    "itens": [
+     [
+      "Agência Sede",
+      "(73) 98211-5025"
+     ],
+     [
+      "Agência Comércio",
+      "(73) 98118-3935"
+     ],
+     [
+      "Agência Regional",
+      "(73) 98178-0779"
+     ]
+    ]
+   },
+   {
+    "cidade": "Itabatã",
+    "itens": [
+     [
+      "Agência",
+      "(73) 98252-2039"
+     ]
+    ]
+   }
+  ],
+  "nota": "*Desconto para cooperado será aplicado mediante apresentação do documento de identificação e do cartão da conta Sicoob."
+ },
+ "selo": "10% OFF nas inscrições das etapas para cooperados Sicoob"
+}

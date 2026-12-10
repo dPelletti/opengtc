@@ -1,0 +1,331 @@
+{
+ "evento": "Open de Verão 2027",
+ "local": "Guaratiba Tênis Clube",
+ "atualizado": "03/12/2026",
+ "fins": [
+  {
+   "n": 1,
+   "titulo": "1º fim de semana",
+   "datas": "Sexta 15 a domingo 17 de janeiro",
+   "rotulo": "15 a 17 de Janeiro",
+   "resumo": "Duplas e 6ª Classe",
+   "dias": [
+    {
+     "nome": "Sexta 15/01",
+     "horarios": [
+      "18:00",
+      "19:30",
+      "21:00"
+     ]
+    },
+    {
+     "nome": "Sábado 16/01",
+     "horarios": [
+      "08:00",
+      "09:30",
+      "11:00",
+      "12:30",
+      "14:00",
+      "15:30",
+      "17:00",
+      "18:30",
+      "20:00",
+      "21:30"
+     ]
+    },
+    {
+     "nome": "Domingo 17/01",
+     "horarios": [
+      "07:00",
+      "08:30",
+      "10:00",
+      "11:30"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "2º fim de semana",
+   "datas": "Quinta 21 a domingo 24 de janeiro",
+   "rotulo": "21 a 24 de Janeiro",
+   "resumo": "Simples e Dupla 1ª Classe",
+   "dias": [
+    {
+     "nome": "Quinta 21/01",
+     "horarios": [
+      "14:30",
+      "16:00",
+      "17:30",
+      "19:00",
+      "20:30",
+      "22:00"
+     ]
+    },
+    {
+     "nome": "Sexta 22/01",
+     "horarios": [
+      "14:00",
+      "15:20",
+      "16:40",
+      "18:00",
+      "19:20",
+      "20:40",
+      "22:00"
+     ]
+    },
+    {
+     "nome": "Sábado 23/01",
+     "horarios": [
+      "07:00",
+      "08:20",
+      "09:40",
+      "11:00",
+      "12:20",
+      "13:40",
+      "15:00",
+      "16:20",
+      "17:40",
+      "19:00",
+      "20:20",
+      "21:40"
+     ]
+    },
+    {
+     "nome": "Domingo 24/01",
+     "horarios": [
+      "07:00",
+      "08:30",
+      "10:00",
+      "11:30"
+     ]
+    }
+   ]
+  }
+ ],
+ "categorias": [
+  {
+   "id": "dupla-segunda",
+   "nome": "Dupla - 2ª Classe",
+   "tipo": "Duplas",
+   "fim": 1,
+   "n": 12,
+   "rodadas": [
+    "Sex 15/01",
+    "Sáb 16/01",
+    "Sáb 16/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "dupla-terceira",
+   "nome": "Dupla - 3ª Classe",
+   "tipo": "Duplas",
+   "fim": 1,
+   "n": 16,
+   "rodadas": [
+    "Sáb 16/01",
+    "Sáb 16/01",
+    "Dom 17/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "dupla-quarta",
+   "nome": "Dupla - 4ª Classe",
+   "tipo": "Duplas",
+   "fim": 1,
+   "n": 16,
+   "rodadas": [
+    "Sáb 16/01",
+    "Sáb 16/01",
+    "Dom 17/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "dupla-quinta",
+   "nome": "Dupla - 5ª Classe",
+   "tipo": "Duplas",
+   "fim": 1,
+   "n": 16,
+   "rodadas": [
+    "Sáb 16/01",
+    "Sáb 16/01",
+    "Dom 17/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "dupla-mista",
+   "nome": "Dupla - Mista",
+   "tipo": "Duplas",
+   "fim": 1,
+   "n": 12,
+   "rodadas": [
+    "Sex 15/01",
+    "Sáb 16/01",
+    "Dom 17/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "dupla-senior",
+   "nome": "Dupla - Sênior",
+   "tipo": "Duplas",
+   "fim": 1,
+   "n": 12,
+   "rodadas": [
+    "Sex 15/01",
+    "Sáb 16/01",
+    "Sáb 16/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "dupla-feminina",
+   "nome": "Dupla - Feminina",
+   "tipo": "Duplas",
+   "fim": 1,
+   "n": 12,
+   "rodadas": [
+    "Sex 15/01",
+    "Sáb 16/01",
+    "Dom 17/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "6a-classe",
+   "nome": "6ª Classe",
+   "tipo": "Simples",
+   "fim": 1,
+   "n": 16,
+   "rodadas": [
+    "Sex 15/01",
+    "Sáb 16/01",
+    "Sáb 16/01",
+    "Dom 17/01"
+   ]
+  },
+  {
+   "id": "1a-classe",
+   "nome": "1ª Classe",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 12,
+   "rodadas": [
+    "Qui 21 e sex 22/01",
+    "Sáb 23/01",
+    "Sáb 23/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "2a-classe",
+   "nome": "2ª Classe",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 16,
+   "rodadas": [
+    "Qui 21 e sex 22/01",
+    "Sáb 23/01",
+    "Dom 24/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "3a-classe",
+   "nome": "3ª Classe",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 32,
+   "rodadas": [
+    "Qui 21 e sex 22/01",
+    "Sáb 23/01",
+    "Sáb 23/01",
+    "Dom 24/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "4a-classe",
+   "nome": "4ª Classe",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 40,
+   "rodadas": [
+    "Qui 21 e sex 22/01",
+    "Sáb 23/01",
+    "Sáb 23/01",
+    "Dom 24/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "5a-classe",
+   "nome": "5ª Classe",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 32,
+   "rodadas": [
+    "Qui 21 e sex 22/01",
+    "Sáb 23/01",
+    "Sáb 23/01",
+    "Dom 24/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "feminino-a",
+   "nome": "Feminino A",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 12,
+   "rodadas": [
+    "Qui 21 e sex 22/01",
+    "Sáb 23/01",
+    "Sáb 23/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "feminino-b",
+   "nome": "Feminino B",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 16,
+   "rodadas": [
+    "Qui 21 e sex 22/01",
+    "Sáb 23/01",
+    "Dom 24/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "feminino-c",
+   "nome": "Feminino C",
+   "tipo": "Simples",
+   "fim": 2,
+   "n": 12,
+   "rodadas": [
+    "Sáb 23/01",
+    "Sáb 23/01",
+    "Dom 24/01",
+    "Dom 24/01"
+   ]
+  },
+  {
+   "id": "dupla-1a-classe",
+   "nome": "Dupla - 1ª Classe",
+   "tipo": "Duplas",
+   "fim": 2,
+   "n": 8,
+   "rodadas": [
+    "Sex 22/01",
+    "Sáb 23/01",
+    "Dom 24/01"
+   ]
+  }
+ ]
+}
