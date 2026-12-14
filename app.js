@@ -696,6 +696,7 @@
     D.ini = res[3] || {};
     setTimeout(renderSpons, 0);
     D.cfg = res[0];
+    D.cfg.categorias = (D.cfg.categorias || []).filter(function (c) { return !c.oculta; });
     D.atl = res[1] || {};
     (res[2].jogos || []).forEach(function (j) {
       if (j && j.c && j.m) D.res[j.c + "|" + j.m] = j;
