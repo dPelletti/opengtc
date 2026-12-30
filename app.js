@@ -215,6 +215,30 @@
   }
   function addOfer(aba) { var o = oferEl(aba); if (o) $("app").appendChild(o); }
 
+  /* Botão "Quero me inscrever": só aparece quando há um número em inicio.json > info.inscricao.whatsapp */
+  function waLink(cat) {
+    var ins = D.ini && D.ini.info && D.ini.info.inscricao;
+    if (!ins) return "";
+    var n = String(ins.whatsapp || "").replace(/\D/g, "");
+    if (n.length < 10) return "";
+    if (n.length <= 11) n = "55" + n;
+    var msg = "Olá! Quero me inscrever no " + ((D.cfg && D.cfg.evento) || "Open de Verão") + (cat ? " na categoria " + cat.nome : "") + ".";
+    return "https://wa.me/" + n + "?text=" + encodeURIComponent(msg);
+  }
+  function waBtn(cat, cls) {
+    var href = waLink(cat);
+    if (!href) return null;
+    var ins = D.ini.info.inscricao;
+    var a = el("a", "btn " + (cls || ""), ins.botao || "Quero me inscrever");
+    a.href = href; a.target = "_blank"; a.rel = "noopener";
+    return a;
+  }
+  /* "Atualizado em …": preenchido em resultados.json > atualizado sempre que o placar muda */
+  function atualizEl() {
+    var t = String(D.atualizado || "").trim();
+    return t ? el("p", "atualiz", "Atualizado em " + t) : null;
+  }
+
   function catPicker(cat, prefix) {
     var cats = D.cfg.categorias;
     var bar = el("div", "pickbar");
@@ -253,6 +277,8 @@
     var n = lista.length;
     head.appendChild(el("p", "catsub", n === 0 ? "Nenhuma inscrição publicada ainda." :
       n + (dupla ? (n === 1 ? " dupla inscrita" : " duplas inscritas") : (n === 1 ? " atleta inscrito" : " atletas inscritos"))));
+    var wb = waBtn(cat, "wa");
+    if (wb) head.appendChild(wb);
     app.appendChild(head);
     if (n) {
       var ol = el("ol", "inscritos");
@@ -285,6 +311,7 @@
     head.appendChild(el("h2", null, cat.nome));
     var un = cat.tipo === "Duplas" ? " duplas" : " atletas";
     head.appendChild(el("p", "dica", "Arraste para o lado para ver as próximas fases."));
+    add(head, atualizEl());
     app.appendChild(head);
     var sc = el("div", "scroller");
     sc.setAttribute("role", "region");
@@ -368,6 +395,8 @@
     var app = $("app");
     app.textContent = "";
     addOfer("jogos");
+    var au = atualizEl();
+    if (au) app.appendChild(au);
     var dias = diaList();
     var dbox = el("div", "pickbar");
     var dlab = el("label", null, "Dia");
@@ -587,10 +616,13 @@
       var ic = {
         local: '<path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/>',
         datas: '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
-        regulamento: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>'
+        regulamento: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',
+        inscricao: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/>'
       };
-      ["local", "datas", "regulamento"].forEach(function (k) {
+      ["local", "datas", "inscricao", "regulamento"].forEach(function (k) {
         var it = inf[k]; if (!it) return;
+        // O card de inscrições só aparece quando tem valor, prazo ou WhatsApp preenchidos
+        if (k === "inscricao" && !it.texto && !(it.linhas || []).length && !waLink(null)) return;
         var c = el("article", "card atr inf");
         var vis = el("div", "atr-vis");
         vis.innerHTML = '<svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ic[k] + '</svg>';
@@ -603,7 +635,13 @@
           if (l[2]) p.appendChild(el("span", "ini", l[2]));
           txt.appendChild(p);
         });
-        if (it.botao && it.link) {
+        if ((it.regras || []).length) {
+          var ul = el("ul", "regras");
+          it.regras.forEach(function (r) { ul.appendChild(el("li", null, r)); });
+          txt.appendChild(ul);
+        }
+        if (k === "inscricao") { add(txt, waBtn(null, "")); }
+        else if (it.botao && it.link) {
           var a = el("a", "btn", it.botao); a.href = it.link;
           if (!/^#/.test(it.link)) { a.target = "_blank"; a.rel = "noopener"; }
           txt.appendChild(a);
@@ -698,6 +736,7 @@
     D.cfg = res[0];
     D.cfg.categorias = (D.cfg.categorias || []).filter(function (c) { return !c.oculta; });
     D.atl = res[1] || {};
+    D.atualizado = res[2].atualizado || "";
     (res[2].jogos || []).forEach(function (j) {
       if (j && j.c && j.m) D.res[j.c + "|" + j.m] = j;
     });

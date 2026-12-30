@@ -208,7 +208,21 @@
       "titulo": "Regulamento",
       "botao": "Ver regulamento",
       "link": "#regulamento",
-      "sub": "Regras de disputa, horários e W.O."
+      "sub": "Regras de disputa, horários e W.O.",
+      "regras": [
+        "Dois sets No-Ad, com super tie-break de 10 pontos se der 1 a 1.",
+        "6ª Classe e Feminino C: sets reduzidos, começando em 2 a 2.",
+        "Finais de todas as categorias: sets completos, a partir de 0 a 0.",
+        "Tolerância de 15 minutos para chegar à quadra, depois é W.O.",
+        "Cada fim de semana termina no domingo às 14h.",
+        "Sem reembolso depois da divulgação das chaves."
+      ]
+    },
+    "inscricao": {
+      "titulo": "Inscrições",
+      "linhas": [],
+      "whatsapp": "",
+      "botao": "Quero me inscrever"
     }
   }
 }
